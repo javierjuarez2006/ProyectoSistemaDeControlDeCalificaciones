@@ -58,10 +58,10 @@
             // dgvEstudiantes
             // 
             this.dgvEstudiantes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvEstudiantes.Location = new System.Drawing.Point(40, 97);
+            this.dgvEstudiantes.Location = new System.Drawing.Point(49, 92);
             this.dgvEstudiantes.Name = "dgvEstudiantes";
             this.dgvEstudiantes.RowHeadersWidth = 62;
-            this.dgvEstudiantes.Size = new System.Drawing.Size(1171, 278);
+            this.dgvEstudiantes.Size = new System.Drawing.Size(1175, 294);
             this.dgvEstudiantes.TabIndex = 1;
             // 
             // gbxReportes
@@ -71,10 +71,10 @@
             this.gbxReportes.Controls.Add(this.lblNotaMenor);
             this.gbxReportes.Controls.Add(this.lblNotaMayor);
             this.gbxReportes.Controls.Add(this.lblPromedio);
-            this.gbxReportes.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.gbxReportes.Font = new System.Drawing.Font("Microsoft Tai Le", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbxReportes.Location = new System.Drawing.Point(663, 392);
             this.gbxReportes.Name = "gbxReportes";
-            this.gbxReportes.Size = new System.Drawing.Size(548, 217);
+            this.gbxReportes.Size = new System.Drawing.Size(561, 228);
             this.gbxReportes.TabIndex = 2;
             this.gbxReportes.TabStop = false;
             this.gbxReportes.Text = "Resumen Estadístico del Grupo";
@@ -82,49 +82,49 @@
             // lblAprobados
             // 
             this.lblAprobados.AutoSize = true;
-            this.lblAprobados.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAprobados.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAprobados.Location = new System.Drawing.Point(7, 160);
             this.lblAprobados.Name = "lblAprobados";
-            this.lblAprobados.Size = new System.Drawing.Size(401, 33);
+            this.lblAprobados.Size = new System.Drawing.Size(464, 37);
             this.lblAprobados.TabIndex = 3;
             this.lblAprobados.Text = "Aprobados: 0 | Reprobados: 0";
             // 
             // lblNotaMenor
             // 
             this.lblNotaMenor.AutoSize = true;
-            this.lblNotaMenor.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNotaMenor.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNotaMenor.Location = new System.Drawing.Point(7, 128);
             this.lblNotaMenor.Name = "lblNotaMenor";
-            this.lblNotaMenor.Size = new System.Drawing.Size(277, 33);
+            this.lblNotaMenor.Size = new System.Drawing.Size(317, 37);
             this.lblNotaMenor.TabIndex = 2;
             this.lblNotaMenor.Text = "Nota Más Baja: 0.00";
             // 
             // lblNotaMayor
             // 
             this.lblNotaMayor.AutoSize = true;
-            this.lblNotaMayor.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNotaMayor.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNotaMayor.Location = new System.Drawing.Point(7, 89);
             this.lblNotaMayor.Name = "lblNotaMayor";
-            this.lblNotaMayor.Size = new System.Drawing.Size(269, 33);
+            this.lblNotaMayor.Size = new System.Drawing.Size(309, 37);
             this.lblNotaMayor.TabIndex = 1;
             this.lblNotaMayor.Text = "Nota Más Alta: 0.00";
             // 
             // lblPromedio
             // 
             this.lblPromedio.AutoSize = true;
-            this.lblPromedio.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPromedio.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblPromedio.Location = new System.Drawing.Point(7, 55);
             this.lblPromedio.Name = "lblPromedio";
-            this.lblPromedio.Size = new System.Drawing.Size(324, 33);
+            this.lblPromedio.Size = new System.Drawing.Size(364, 37);
             this.lblPromedio.TabIndex = 0;
             this.lblPromedio.Text = "Promedio General: 0.00";
             // 
             // btnCalcular
             // 
-            this.btnCalcular.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCalcular.Location = new System.Drawing.Point(459, 392);
+            this.btnCalcular.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCalcular.Location = new System.Drawing.Point(373, 392);
             this.btnCalcular.Name = "btnCalcular";
-            this.btnCalcular.Size = new System.Drawing.Size(198, 111);
+            this.btnCalcular.Size = new System.Drawing.Size(284, 111);
             this.btnCalcular.TabIndex = 3;
             this.btnCalcular.Text = "Calcular Estadísticas";
             this.btnCalcular.UseVisualStyleBackColor = true;
@@ -132,10 +132,10 @@
             // 
             // btnCargarDatos
             // 
-            this.btnCargarDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCargarDatos.Location = new System.Drawing.Point(459, 509);
+            this.btnCargarDatos.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCargarDatos.Location = new System.Drawing.Point(373, 506);
             this.btnCargarDatos.Name = "btnCargarDatos";
-            this.btnCargarDatos.Size = new System.Drawing.Size(198, 109);
+            this.btnCargarDatos.Size = new System.Drawing.Size(284, 115);
             this.btnCargarDatos.TabIndex = 4;
             this.btnCargarDatos.Text = "Refrescar Datos";
             this.btnCargarDatos.UseVisualStyleBackColor = true;
@@ -144,33 +144,33 @@
             // lblCarnet
             // 
             this.lblCarnet.AutoSize = true;
-            this.lblCarnet.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCarnet.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCarnet.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.lblCarnet.Location = new System.Drawing.Point(16, 396);
             this.lblCarnet.Name = "lblCarnet";
-            this.lblCarnet.Size = new System.Drawing.Size(117, 33);
+            this.lblCarnet.Size = new System.Drawing.Size(129, 36);
             this.lblCarnet.TabIndex = 5;
             this.lblCarnet.Text = "Carnet:";
             // 
             // lblNombre
             // 
             this.lblNombre.AutoSize = true;
-            this.lblNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNombre.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNombre.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.lblNombre.Location = new System.Drawing.Point(16, 447);
             this.lblNombre.Name = "lblNombre";
-            this.lblNombre.Size = new System.Drawing.Size(134, 33);
+            this.lblNombre.Size = new System.Drawing.Size(145, 36);
             this.lblNombre.TabIndex = 6;
             this.lblNombre.Text = "Nombre:";
             // 
             // lblApellido
             // 
             this.lblApellido.AutoSize = true;
-            this.lblApellido.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblApellido.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblApellido.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.lblApellido.Location = new System.Drawing.Point(14, 492);
             this.lblApellido.Name = "lblApellido";
-            this.lblApellido.Size = new System.Drawing.Size(136, 33);
+            this.lblApellido.Size = new System.Drawing.Size(152, 36);
             this.lblApellido.TabIndex = 7;
             this.lblApellido.Text = "Apellido:";
             // 
@@ -198,11 +198,11 @@
             // lblNota
             // 
             this.lblNota.AutoSize = true;
-            this.lblNota.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNota.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNota.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.lblNota.Location = new System.Drawing.Point(11, 538);
+            this.lblNota.Location = new System.Drawing.Point(14, 538);
             this.lblNota.Name = "lblNota";
-            this.lblNota.Size = new System.Drawing.Size(89, 33);
+            this.lblNota.Size = new System.Drawing.Size(97, 36);
             this.lblNota.TabIndex = 11;
             this.lblNota.Text = "Nota:";
             // 
@@ -216,11 +216,11 @@
             // lblEstado
             // 
             this.lblEstado.AutoSize = true;
-            this.lblEstado.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEstado.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblEstado.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.lblEstado.Location = new System.Drawing.Point(11, 585);
             this.lblEstado.Name = "lblEstado";
-            this.lblEstado.Size = new System.Drawing.Size(120, 33);
+            this.lblEstado.Size = new System.Drawing.Size(132, 36);
             this.lblEstado.TabIndex = 13;
             this.lblEstado.Text = "Estado:";
             // 
@@ -239,10 +239,10 @@
             // 
             // btnGuardar
             // 
-            this.btnGuardar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnGuardar.Location = new System.Drawing.Point(17, 638);
+            this.btnGuardar.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnGuardar.Location = new System.Drawing.Point(6, 638);
             this.btnGuardar.Name = "btnGuardar";
-            this.btnGuardar.Size = new System.Drawing.Size(171, 54);
+            this.btnGuardar.Size = new System.Drawing.Size(207, 63);
             this.btnGuardar.TabIndex = 15;
             this.btnGuardar.Text = "Guardar";
             this.btnGuardar.UseVisualStyleBackColor = true;
@@ -250,10 +250,10 @@
             // 
             // btnEditar
             // 
-            this.btnEditar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEditar.Location = new System.Drawing.Point(528, 638);
+            this.btnEditar.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEditar.Location = new System.Drawing.Point(410, 638);
             this.btnEditar.Name = "btnEditar";
-            this.btnEditar.Size = new System.Drawing.Size(125, 54);
+            this.btnEditar.Size = new System.Drawing.Size(151, 63);
             this.btnEditar.TabIndex = 16;
             this.btnEditar.Text = "Editar";
             this.btnEditar.UseVisualStyleBackColor = true;
@@ -261,10 +261,10 @@
             // 
             // btnEliminar
             // 
-            this.btnEliminar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEliminar.Location = new System.Drawing.Point(194, 638);
+            this.btnEliminar.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEliminar.Location = new System.Drawing.Point(219, 638);
             this.btnEliminar.Name = "btnEliminar";
-            this.btnEliminar.Size = new System.Drawing.Size(167, 54);
+            this.btnEliminar.Size = new System.Drawing.Size(183, 63);
             this.btnEliminar.TabIndex = 17;
             this.btnEliminar.Text = "Eliminar";
             this.btnEliminar.UseVisualStyleBackColor = true;
@@ -272,10 +272,10 @@
             // 
             // btnLimpiar
             // 
-            this.btnLimpiar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLimpiar.Location = new System.Drawing.Point(367, 638);
+            this.btnLimpiar.Font = new System.Drawing.Font("Bookman Old Style", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLimpiar.Location = new System.Drawing.Point(567, 638);
             this.btnLimpiar.Name = "btnLimpiar";
-            this.btnLimpiar.Size = new System.Drawing.Size(155, 54);
+            this.btnLimpiar.Size = new System.Drawing.Size(172, 63);
             this.btnLimpiar.TabIndex = 18;
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.UseVisualStyleBackColor = true;
@@ -283,11 +283,11 @@
             // 
             // btnCerrarSesion
             // 
-            this.btnCerrarSesion.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCerrarSesion.Font = new System.Drawing.Font("Bookman Old Style", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCerrarSesion.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.btnCerrarSesion.Location = new System.Drawing.Point(663, 626);
+            this.btnCerrarSesion.Location = new System.Drawing.Point(745, 638);
             this.btnCerrarSesion.Name = "btnCerrarSesion";
-            this.btnCerrarSesion.Size = new System.Drawing.Size(548, 66);
+            this.btnCerrarSesion.Size = new System.Drawing.Size(479, 63);
             this.btnCerrarSesion.TabIndex = 19;
             this.btnCerrarSesion.Text = "CERRAR SESIÓN";
             this.btnCerrarSesion.UseVisualStyleBackColor = true;
