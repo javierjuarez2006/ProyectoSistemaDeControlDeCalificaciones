@@ -53,7 +53,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Oculta botones CRUD y bloquea campos si el usuario es "Estudiante" (solo lectura)
         private void AplicarPermisosSegunRol()
         {
             if (rolActual == "Estudiante")
@@ -88,7 +88,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Consulta SQL Server uniendo Calificaciones y Estudiantes para mostrar los registros en la grilla
         private void CargarDatosEnTabla()
         {
             try
@@ -138,7 +138,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Refresca la tabla desde la base de datos y limpia los campos del formulario
         private void btnCargarDatos_Click(object sender, EventArgs e)
         {
             CargarDatosEnTabla();
@@ -275,7 +275,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Pasa los datos de la fila seleccionada a las cajas de texto y cambia el botón a "Actualizar"
         private void btnEditar_Click(object sender, EventArgs e)
         {
             if (dgvEstudiantes.CurrentRow == null || dgvEstudiantes.CurrentRow.Index < 0)
@@ -303,7 +303,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Elimina primero la calificación y luego el estudiante tras pedir confirmación
         private void btnEliminar_Click(object sender, EventArgs e)
         {
             if (dgvEstudiantes.CurrentRow == null || dgvEstudiantes.CurrentRow.Index < 0)
@@ -351,7 +351,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Limpia las entradas de texto y quita la selección actual de la tabla
         private void btnLimpiar_Click(object sender, EventArgs e)
         {
             LimpiarCampos();
@@ -361,7 +361,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Restablece los campos de captura y devuelve el botón principal al modo "Guardar"
         private void LimpiarCampos()
         {
             txtCarnet.Clear();
@@ -376,7 +376,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Recorre las filas cargadas para calcular promedio, nota mayor, nota menor y conteo de aprobados/reprobados
         private void btnCalcular_Click(object sender, EventArgs e)
         {
             if (dgvEstudiantes.Rows.Count == 0)
@@ -431,7 +431,7 @@ ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
 
 
 
-
+        // Abre una nueva instancia de frmLogin y cierra el formulario actual al confirmar cierre de sesión
         private void btnCerrarSesion_Click(object sender, EventArgs e)
         {
             DialogResult resultado = MessageBox.Show(
